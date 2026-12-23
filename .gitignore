@@ -1,0 +1,11 @@
+# Vendor firmware is intentionally not redistributed.
+firmware-local/
+*.iap
+*.bin
+
+# Local captures and machine-specific diagnostics.
+*.har
+*.pcap
+*.log
+browser-profile/
+chrome-profile/
